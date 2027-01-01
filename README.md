@@ -23,5 +23,6 @@ Queries on a vehicles database: makes, models, sub-models, bodies, drive types a
 | [13](vehicles-database/Q13_Get_all_Makes_Count_Of_Vehicles_that_manufactures_more_than_20K_Vehicles.sql) | Makes with more than 20,000 vehicles, highest first | `HAVING`, and the same result with a CTE and a subquery |
 | [14](vehicles-database/Q14_Get_all_Makes_with_make_starts_with_B.sql) | Makes that start with B | `LIKE` with the `%` wildcard |
 | [15](vehicles-database/Q15_Get_all_Makes_with_make_ends_with_W.sql) | Makes that end with W | `LIKE` with a leading `%` wildcard |
+| [16](vehicles-database/Q16_Get_all_Makes_that_manufactures_DriveTypeName_FWD.sql) | Makes that manufacture FWD vehicles | `DISTINCT`, joining 3 tables |
 
 More problems will be added over time.
