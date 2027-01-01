@@ -24,5 +24,6 @@ Queries on a vehicles database: makes, models, sub-models, bodies, drive types a
 | [14](vehicles-database/Q14_Get_all_Makes_with_make_starts_with_B.sql) | Makes that start with B | `LIKE` with the `%` wildcard |
 | [15](vehicles-database/Q15_Get_all_Makes_with_make_ends_with_W.sql) | Makes that end with W | `LIKE` with a leading `%` wildcard |
 | [16](vehicles-database/Q16_Get_all_Makes_that_manufactures_DriveTypeName_FWD.sql) | Makes that manufacture FWD vehicles | `DISTINCT`, joining 3 tables |
+| [17](vehicles-database/Q17_Get_total_Makes_that_Mantufactures_DriveTypeName_FWD.sql) | Number of makes that manufacture FWD vehicles | `COUNT` over a `DISTINCT` subquery |
 
 More problems will be added over time.
