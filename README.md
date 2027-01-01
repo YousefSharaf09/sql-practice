@@ -20,5 +20,6 @@ Queries on a vehicles database: makes, models, sub-models, bodies, drive types a
 | [10](vehicles-database/Q10_Get_all_Makes_that_runs_with_GAS.sql) | All makes that run on gas | `DISTINCT` |
 | [11](vehicles-database/Q11_Get_Total_Makes_that_runs_with_GAS.sql) | Number of makes that run on gas | `COUNT(DISTINCT ...)`, and the same result with a subquery |
 | [12](vehicles-database/Q12_Count_Vehicles_by_make_and_order_them_by_NumberOfVehicles_from_high_to_low.sql) | Number of vehicles per make, highest first | `GROUP BY`, and the same result with a subquery |
+| [13](vehicles-database/Q13_Get_all_Makes_Count_Of_Vehicles_that_manufactures_more_than_20K_Vehicles.sql) | Makes with more than 20,000 vehicles, highest first | `HAVING`, and the same result with a CTE and a subquery |
 
 More problems will be added over time.
