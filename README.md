@@ -27,5 +27,6 @@ Queries on a vehicles database: makes, models, sub-models, bodies, drive types a
 | [17](vehicles-database/Q17_Get_total_Makes_that_Mantufactures_DriveTypeName_FWD.sql) | Number of makes that manufacture FWD vehicles | `COUNT` over a `DISTINCT` subquery |
 | [18](vehicles-database/Q18_Get_total_vehicles_per_DriveTypeName_Per_Make_and_order_them_per_make_asc_then_per_total_Desc.sql) | Vehicles per drive type per make, by make and then highest first | Grouping and ordering by two columns |
 | [19](vehicles-database/Q19_Get_total_vehicles_per_DriveTypeName_Per_Make_then_filter_only_results_with_total_more_than_10_000.sql) | Vehicles per drive type per make, only totals above 10,000 | `HAVING` on a two-column group |
+| [20](vehicles-database/Q20_Get_all_Vehicles_that_number_of_doors_is_not_specified.sql) | Vehicles with no number of doors specified | `IS NULL` |
 
 More problems will be added over time.
